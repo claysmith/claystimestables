@@ -11,7 +11,8 @@ of the Expo/React Native version that lived at `../../expo/claystimestables`
 - App target: `Clay's Times Tables`; test target: `Clay's Times TablesTests`
 - Bundle identifier: `com.claysmithr.times-tables`
 - Development team: `CG5C4WJAD8` (automatic signing)
-- Deployment target: iOS 27.2, iPhone and iPad, portrait only
+- Deployment target: iOS 27.2, iPhone and iPad
+- iPhone is portrait-only; iPad declares all four orientations for multitasking
 - The SDK also declares visionOS support; iOS-only APIs must stay guarded
 - No third-party dependencies, no CI
 
@@ -216,5 +217,6 @@ Run through the following after UI, quiz, timer, or persistence changes:
 8. Relaunch preserves range, timer, tracked facts, completion state, color
    scheme, and appearance.
 9. Check all five schemes in light and dark, plus System appearance.
-10. Check iPhone and iPad layouts, the numeric keyboard, and the keyboard
-    "Submit" toolbar button.
+10. Check iPhone and iPad layouts, including iPad landscape and upside-down
+    orientations, the numeric keyboard, and the keyboard "Submit" toolbar
+    button.

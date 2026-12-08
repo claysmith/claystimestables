@@ -68,8 +68,9 @@ xcodebuild -project "Clay's Times Tables.xcodeproj" \
 ```
 
 The app targets iOS 27.2 (and visionOS), uses bundle identifier
-`com.claysmithr.times-tables`, and is portrait-only on iPhone and iPad. Signing
-uses automatic signing with the template's development team.
+`com.claysmithr.times-tables`, and is portrait-only on iPhone. iPad supports all
+orientations so it can participate in iPad multitasking. Signing uses automatic
+signing with the template's development team.
 
 Run the unit tests with:
 
